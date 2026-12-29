@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/night.png" alt="Comi, a pixel dog, at a desk in a night-time room" width="100%">
+  <img src="docs/assets/banner.png" alt="Comi: your smart dog for the working day. Encrypted, local-first, AI-assisted, smart." width="100%">
 </p>
 
 # Comi
