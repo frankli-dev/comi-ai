@@ -39,10 +39,10 @@ The installer isn’t signed yet, so Windows may say the app is new: choose **Mo
 **Check your download (optional).** The release page lists a `sha256:` digest next to the installer. [`verify/`](verify) is a tiny Rust tool, with no dependencies and no network access, that compares the two:
 
 ```sh
-cargo run --release --manifest-path verify/Cargo.toml -- Comi_0.3.1_x64-setup.exe sha256:<digest from the release page>
+cargo run --release --manifest-path verify/Cargo.toml -- Comi_0.3.2_x64-setup.exe sha256:<digest from the release page>
 ```
 
-It prints `OK` when the file is the published one. In PowerShell, `Get-FileHash Comi_0.3.1_x64-setup.exe` gives the same hash.
+It prints `OK` when the file is the published one. In PowerShell, `Get-FileHash Comi_0.3.2_x64-setup.exe` gives the same hash.
 
 Comi is free for now. A paid plan comes later; the website will say what’s in it before it starts.
 
