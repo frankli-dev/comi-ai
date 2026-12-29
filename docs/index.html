@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comi · the offline companion for developers</title>
+<meta name="description" content="Comi counts your working day by project, keeps your keys and servers in one place, and reminds you at a natural break. Free for now, for Windows. Works offline.">
+<meta property="og:title" content="Comi · the offline companion for developers">
+<meta property="og:description" content="Know where your day went. Offline. Free for now, for Windows 10 and 11.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0E1014">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <nav class="wrap nav-row" aria-label="Site">
+    <a class="brand" href="#top" aria-label="Comi, home">
+      <span class="tile"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><use href="#paw"></use></svg></span>
+      <b>Comi</b>
+    </a>
+    <div class="nav-links">
+      <a href="#day">A day with Comi</a>
+      <a href="#why">Why Comi</a>
+      <a href="#pages">Pages</a>
+      <a href="#offline">Offline</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#together">Work with us</a>
+    </div>
+    <a class="btn btn-primary btn-sm" href="#install">Download</a>
+  </nav>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="paw" viewBox="0 0 24 24">
+    <path d="M4.5 9.3a1.9 1.9 0 1 0 3.8 0a1.9 1.9 0 1 0 -3.8 0zM7.9 5.7a2 2 0 1 0 4 0a2 2 0 1 0 -4 0zM12.1 5.7a2 2 0 1 0 4 0a2 2 0 1 0 -4 0zM15.7 9.3a1.9 1.9 0 1 0 3.8 0a1.9 1.9 0 1 0 -3.8 0zM12 11.1c-3 0 -5.5 3 -5.5 5.6c0 1.7 1.3 2.6 2.8 2.6c1.1 0 1.8 -0.6 2.7 -0.6c0.9 0 1.6 0.6 2.7 0.6c1.5 0 2.8 -0.9 2.8 -2.6c0 -2.6 -2.5 -5.6 -5.5 -5.6z" fill="#5B8CFF"></path>
+    <path d="M7.4 15.3h2.1l1.1-1.9 1.7 3.6 1.1-1.7h3.2" fill="none" stroke="#12151A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+  </symbol>
+</svg>
+
+<main id="main">
+
+<!-- HERO -->
+<section id="top" class="wrap hero">
+  <div class="hero-text">
+    <span class="pill">Comi 0.3 · works offline · Windows 10 and 11 · free for now</span>
+    <h1>Know where your day went. Offline.</h1>
+    <p class="lead">Comi counts your work by project and writes up your day at 18:00, on your PC. No timers, no screenshots, no cloud.</p>
+    <ul class="ticks">
+      <li><b>Works offline.</b> Online only for your mail and calendars, when you ask</li>
+      <li>No screenshots, no screen text, no cloud AI</li>
+      <li>Your data stays on your PC, encrypted · free for now</li>
+    </ul>
+    <div class="row">
+      <a class="btn btn-primary" href="https://github.com/frankli-dev/comi-ai/releases/latest">Download for Windows</a>
+      <a class="btn" href="#changelog">What’s new in 0.3</a>
+    </div>
+  </div>
+  <figure class="card daycard" aria-label="Example: Comi’s end of day summary">
+    <div class="daycard-head"><b>Your day · Tue Dec 29</b><span class="muted">· 7 h 40 worked</span><span class="tag tag-ai">LOCAL AI</span></div>
+    <div class="bar" aria-hidden="true"><span class="grow" style="width:52%;background:#2D6CFF"></span><span class="grow" style="width:30%;background:#E39A4C"></span><span class="grow" style="width:18%;background:#8A92A0"></span></div>
+    <div class="legend"><span><i style="background:#5B8CFF"></i>Billing 4 h 00</span><span><i style="background:#E39A4C"></i>Acme shop 2 h 20</span><span><i style="background:#8A92A0"></i>Unsorted 1 h 20</span></div>
+    <dl class="lines">
+      <div><dt class="c-green">DONE</dt><dd>Billing v2.3 went live at 15:12, and you ticked off the reply to Marco.</dd></div>
+      <div><dt class="c-blue">FEATURES</dt><dd>Billing: invoice export, webhook retries · Acme shop: checkout copy</dd></div>
+      <div><dt class="c-people">PEOPLE</dt><dd>Mostly Dana (40 min), then Marco</dd></div>
+      <div><dt class="c-orange">OPEN</dt><dd>The checkout copy still waits on Dana, since Friday.</dd></div>
+      <div><dt class="c-blue">TOMORROW</dt><dd>10:00 call Marco · GitHub deploy token expires</dd></div>
+    </dl>
+    <figcaption class="faint small">Written at 18:00 by a small model on this PC, from what Comi counted. No window contents, no mail.</figcaption>
+  </figure>
+</section>
+
+<!-- OFFLINE -->
+<section id="offline" class="band band-green">
+  <div class="wrap split">
+    <div class="grow-1">
+      <span class="offline-badge"><i></i>OFFLINE BY DEFAULT</span>
+      <h2 class="h-big">Pull the network cable. Comi keeps working.</h2>
+      <p class="lead">Your timeline, projects, vault, cues, to dos and the AI itself all run on your PC. There is no Comi server, no account and no sync.</p>
+    </div>
+    <div class="card grow-1 list-card">
+      <b class="eyebrow muted">IT GOES ONLINE ONLY WHEN YOU ASK</b>
+      <ul class="arrows">
+        <li>Your mail, when you press Check in Inbox</li>
+        <li>Your Google and Outlook calendars, to stay up to date</li>
+        <li>The AI model, downloaded once when you turn it on</li>
+        <li>An API request you send, or an SSH session you open</li>
+      </ul>
+      <p class="small muted rule-top">Nothing in the background. Nothing about you, ever: no telemetry, no analytics, no crash reports.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHO + PROBLEM -->
+<section class="wrap section">
+  <div class="head">
+    <b class="eyebrow c-blue">WHO IT’S FOR</b>
+    <h2>Developers with too many projects, repos, servers, keys and people to keep in their head.</h2>
+    <p class="lead">And who will never let a tracker send their screen to the cloud.</p>
+  </div>
+  <div class="grid grid-4">
+    <article class="card problem"><h3>“What did I actually do today?”</h3><p class="muted">By evening the day is a blur, and the standup gets written from memory.</p><p class="fix"><b class="c-purple">Comi:</b> counts your time by project and writes the day up at 18:00.</p></article>
+    <article class="card problem"><h3>Reminders break your focus</h3><p class="muted">They pop up mid-thought, so you turn them off, then forget.</p><p class="fix"><b class="c-cues">Comi:</b> holds every cue until a natural break.</p></article>
+    <article class="card problem"><h3>Your working world is scattered</h3><p class="muted">.env files, SSH keys, API tokens, domains, certificates, who’s waiting on you.</p><p class="fix"><b class="c-blue">Comi:</b> one place, linked by project, with expiry warnings.</p></article>
+    <article class="card problem"><h3>Trackers ask too much</h3><p class="muted">Screenshots, keystrokes, cloud AI reading client code.</p><p class="fix"><b class="c-green">Comi:</b> none of that. Local, encrypted, and it asks before it counts.</p></article>
+  </div>
+</section>
+
+<!-- A DAY WITH COMI -->
+<section id="day" class="band">
+  <div class="wrap section">
+    <div class="head">
+      <b class="eyebrow c-blue">A DAY WITH COMI</b>
+      <h2>From the first coffee to the last commit.</h2>
+      <p class="lead">No timers to start, no forms to fill. Comi counts quietly and speaks up only at a break.</p>
+    </div>
+    <ol class="story">
+      <li style="--c:var(--cues)"><time>09:10</time><span class="dot"></span>
+        <div class="story-body"><div><h3>A short hello, not a dashboard.</h3><p class="muted">At your first break of the morning, one cue: what’s on for today. Click it to see the list.</p></div>
+        <div class="card mini"><b class="eyebrow">CUE</b><b>3 to dos for today</b><span class="muted">Send Dana the checkout questions · Renew the staging cert · …</span></div></div></li>
+      <li style="--c:var(--blue)"><time>10:30</time><span class="dot"></span>
+        <div class="story-body"><div><h3>Say it once, forget it.</h3><p class="muted">One line from anywhere in Windows: “in 1 hour: call Dana back”. Add @Dana and the project, or press Alt 6 to make it a to do.</p></div>
+        <div class="card mini"><b class="eyebrow">REMINDER</b><b>“call Dana back”</b><span class="muted">today 11:30 (in 1 h) · Acme shop</span></div></div></li>
+      <li style="--c:var(--timeline)"><time>all day</time><span class="dot"></span>
+        <div class="story-body"><div><h3>Your time sorts itself.</h3><p class="muted">The apps, repos and folders you work in become time per project. Commits, pushes and deploys land on the timeline as they happen.</p></div>
+        <div class="card mini"><b class="eyebrow">TIMELINE</b><b>Billing 4 h 00 · Acme shop 2 h 20</b><span class="muted">9 commits · 1 deploy · 2 Moments</span></div></div></li>
+      <li style="--c:var(--orange)"><time>14:00</time><span class="dot"></span>
+        <div class="story-body"><div><h3>Reminders wait for a pause.</h3><p class="muted">You stop typing, switch app or come back from away: that’s when the cue shows. Never mid-sentence, never on a shared screen.</p></div>
+        <div class="card mini"><b class="eyebrow">WARNING</b><b>staging.acme.dev certificate ends in 9 days</b><span class="muted">Got it · Remind me later</span></div></div></li>
+      <li style="--c:var(--purple)"><time>18:00</time><span class="dot"></span>
+        <div class="story-body"><div><h3>The day, written up.</h3><p class="muted">Where the time went, what you finished, which features moved, who you talked with, what’s still open. Every day goes into a journal.</p></div>
+        <div class="card mini"><b class="eyebrow">YOUR DAY · TUE DEC 29</b><b>7 h 40 worked · Billing, Acme shop</b><span class="muted">DONE: Billing v2.3 went live at 15:12 …</span></div></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- PLAYGROUND -->
+<section class="wrap section split">
+  <div class="grow-1">
+    <b class="eyebrow c-cues">TRY IT HERE</b>
+    <h2>One hotkey, one line, said your way.</h2>
+    <p class="muted">Ctrl Alt R opens this bar anywhere in Windows. Type below and watch Comi read it. The same kind of bar logs a Moment (Ctrl Shift M) or finds anything (Ctrl K).</p>
+  </div>
+  <div class="card play grow-2">
+    <div class="play-input">
+      <label for="line" class="c-cues kbd-label">Ctrl Alt R</label>
+      <input id="line" value="in 1 hour: call Dana back" autocomplete="off" spellcheck="false" placeholder="in 1 hour: call Dana back">
+    </div>
+    <div class="chips" aria-label="Examples">
+      <button type="button" data-line="in 1 hour: call Dana back">in 1 hour: call Dana back</button>
+      <button type="button" data-line="at my next break: check the deploy">at my next break: check the deploy</button>
+      <button type="button" data-line="tomorrow 9am: send the invoice">tomorrow 9am: send the invoice</button>
+      <button type="button" data-line="review the PR in 20 min">review the PR in 20 min</button>
+    </div>
+    <div class="play-out" aria-live="polite"><b class="eyebrow c-blue">REMINDER</b><span id="what">“call Dana back”</span><b id="when">today 15:42 (in 1 h)</b></div>
+    <p id="note" class="faint small play-note">Comi read the time from your words. This demo’s clock says 14:42.</p>
+  </div>
+</section>
+
+<!-- CUES + RULES VS AI -->
+<section class="wrap section grid grid-2">
+  <article class="card feature">
+    <b class="eyebrow c-cues">CUES, NOT NOTIFICATIONS</b>
+    <h3>It waits while you type.</h3>
+    <p class="muted">A reminder never cuts into a thought. It waits for a natural break: you stop typing, switch app, or come back from away. Never during full screen, presenting, or screen share.</p>
+    <div class="cue-demo" aria-hidden="true">
+      <div class="code">
+        <span>billing/webhooks.ts</span>
+        <span class="typingrow"><i class="typing"></i><i class="caret"></i></span>
+        <i class="line60"></i>
+        <span class="pausechip">paused · a natural break</span>
+      </div>
+      <div class="toast waitcue"><b class="eyebrow c-cues">REMINDER · 14:00</b><span>Call Marco about the deposit</span></div>
+    </div>
+  </article>
+  <article class="card feature">
+    <b class="eyebrow c-purple">LOCAL AI, OPTIONAL</b>
+    <h3>Small, offline, and never required.</h3>
+    <p class="muted">Turn on Local AI and a 1.1 GB model on your PC writes the evening summary. Turn it off and the same facts come as plain lines. Flip it:</p>
+    <div class="seg" role="radiogroup" aria-label="Who writes the summary">
+      <button type="button" role="radio" aria-checked="false" data-by="rules">Written by rules</button>
+      <button type="button" role="radio" aria-checked="true" data-by="ai">Written by local AI</button>
+    </div>
+    <dl class="lines inset" id="flip">
+      <div><dt class="c-green">DONE</dt><dd data-ai="Billing v2.3 went live at 15:12, and you ticked off the reply to Marco." data-rules="“Billing v2.3” (Deploy, 15:12) · 1 to do ticked off">Billing v2.3 went live at 15:12, and you ticked off the reply to Marco.</dd></div>
+      <div><dt class="c-blue">FEATURES</dt><dd data-ai="Billing: invoice export and webhook retries; Acme shop: the checkout copy." data-rules="Billing: 9 commits · Acme shop: 2 commits">Billing: invoice export and webhook retries; Acme shop: the checkout copy.</dd></div>
+      <div><dt class="c-orange">OPEN</dt><dd data-ai="The checkout copy still waits on Dana, since Friday." data-rules="“Checkout copy” (Blocker, since Fri)">The checkout copy still waits on Dana, since Friday.</dd></div>
+    </dl>
+    <p class="faint small">The AI runs as a separate program with no network code. Every number it writes is checked against what Comi counted.</p>
+  </article>
+</section>
+
+<!-- WHY COMI -->
+<section id="why" class="band">
+  <div class="wrap section split top">
+    <div class="grow-1">
+      <b class="eyebrow c-blue">WHY “COMI”</b>
+      <h2>A smart dog for your working day.</h2>
+      <p class="muted">Think of a good dog: it greets you, fetches what you need, guards the house, and never wanders off with your things. Comi is built to behave like one, beside your work.</p>
+      <p class="muted">Say the name out loud and it’s what you call to a dog: <b class="fg">come here</b>. Out of your way all day; one hotkey and it comes.</p>
+      <p class="muted">It’s also short for <b class="fg">companion</b>, from the Latin <i>com</i> “with” and <i>panis</i> “bread”: the one who shares your bread. Comi sits at your table, not in someone’s cloud.</p>
+      <div class="card paw-card">
+        <span class="tile tile-lg"><svg width="44" height="44" viewBox="0 0 24 24" aria-hidden="true"><use href="#paw"></use></svg></span>
+        <span class="muted small"><b class="fg">The pulse paw.</b> The paw is the companion; the line through it is the pulse of your day.</span>
+      </div>
+    </div>
+    <div class="grid grid-2 grow-1 dog">
+      <div class="card"><h3>Greets</h3><p class="muted small">A short hello in the morning: today’s to dos and what’s due.</p></div>
+      <div class="card"><h3>Fetches</h3><p class="muted small">Ctrl K finds any project, Moment, person, host or setting.</p></div>
+      <div class="card"><h3>Guards</h3><p class="muted small">Your keys live in an encrypted vault, and Comi locks with Windows.</p></div>
+      <div class="card"><h3>Asks before sniffing</h3><p class="muted small">Nothing is counted until you say yes, sensor by sensor.</p></div>
+      <div class="card"><h3>Nudges</h3><p class="muted small">At a break, never while you type. One cue at a time.</p></div>
+      <div class="card"><h3>Stays home</h3><p class="muted small">Local only. Loyal to one person, on one PC.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PAGES -->
+<section id="pages" class="wrap section">
+  <div class="head">
+    <b class="eyebrow c-blue">ONE PLACE FOR YOUR WORKING WORLD</b>
+    <h2>Eleven pages, one colour each.</h2>
+  </div>
+  <div class="grid grid-tour">
+    <div class="card page" style="--c:var(--blue)"><h3>Today</h3><p class="muted">Your day so far, what’s waiting, and the 18:00 summary.</p></div>
+    <div class="card page" style="--c:var(--timeline)"><h3>Timeline</h3><p class="muted">Day, week and month by project, with Moments and the Days journal.</p></div>
+    <div class="card page" style="--c:var(--projects)"><h3>Projects</h3><p class="muted">Repos, folders and apps that make a project, and the rules that sort time.</p></div>
+    <div class="card page" style="--c:var(--people)"><h3>People</h3><p class="muted">Who you work with, by organisation, with @mentions everywhere.</p></div>
+    <div class="card page" style="--c:var(--inbox)"><h3>Inbox</h3><p class="muted">Your calendars and mail on one page, shown and never stored.</p></div>
+    <div class="card page" style="--c:var(--assets)"><h3>Assets</h3><p class="muted">Servers, domains, databases and certificates, with expiry warnings.</p></div>
+    <div class="card page" style="--c:var(--purple)"><h3>Vault</h3><p class="muted">Your KeePass file, opened inside Comi and linked to projects.</p></div>
+    <div class="card page" style="--c:var(--cues)"><h3>Cues</h3><p class="muted">Reminders, to dos and warnings, delivered at a natural break.</p></div>
+    <div class="card page" style="--c:var(--map)"><h3>Map</h3><p class="muted">A bird’s-eye view of projects, people and assets, sized by time.</p></div>
+    <div class="card page" style="--c:var(--green)"><h3>SSH</h3><p class="muted">Hosts, a terminal and snippets, with keys from the vault.</p></div>
+    <div class="card page" style="--c:var(--orange)"><h3>API</h3><p class="muted">A small API client with environments, secrets kept in the vault.</p></div>
+  </div>
+</section>
+
+<!-- PRIVACY -->
+<section id="privacy" class="band">
+  <div class="wrap section">
+    <div class="head">
+      <b class="eyebrow c-green">PRIVATE BY DESIGN</b>
+      <h2>What never leaves your PC, and the few things that do.</h2>
+    </div>
+    <div class="grid grid-2">
+      <div class="card list-card">
+        <h3>Comi never</h3>
+        <ul class="crosses">
+          <li>Takes screenshots, or reads text off your screen (no OCR)</li>
+          <li>Records your keystrokes or what you type</li>
+          <li>Sends your work to a cloud AI</li>
+          <li>Stores your mail: it’s shown, then gone</li>
+          <li>Counts anything you haven’t allowed</li>
+          <li>Shows itself on a shared screen</li>
+        </ul>
+      </div>
+      <div class="card list-card">
+        <h3>Goes online only when</h3>
+        <ul class="arrows">
+          <li>Your mail, when you press Check in Inbox</li>
+          <li>Your Google and Outlook calendars, to stay up to date</li>
+          <li>The AI model, downloaded once when you turn it on</li>
+          <li>An API request you send, or an SSH session you open</li>
+        </ul>
+        <p class="faint small">Everything Comi keeps is in an encrypted database on your PC, opened by your master password. Backups are encrypted too.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTALL -->
+<section id="install" class="wrap section">
+  <div class="head">
+    <b class="eyebrow c-blue">INSTALL</b>
+    <h2>Up and running in three minutes.</h2>
+  </div>
+  <ol class="grid grid-3 steps">
+    <li class="card"><span class="num">1</span><h3>Download and run the installer</h3><p class="muted">It installs for your user only, with no admin prompt. Windows may warn that the app is new: More info, then Run anyway.</p></li>
+    <li class="card"><span class="num">2</span><h3>Choose a master password</h3><p class="muted">It encrypts everything Comi keeps. Save the Recovery Kit somewhere safe.</p></li>
+    <li class="card"><span class="num">3</span><h3>Pick what Comi may count</h3><p class="muted">Turn on the sensors you want, add your projects, and let Comi sit in the tray.</p></li>
+  </ol>
+  <div class="row">
+    <a class="btn btn-primary" href="https://github.com/frankli-dev/comi-ai/releases/latest">Download Comi 0.3.0 (7 MB)</a>
+    <span class="muted small">64-bit Windows 11, or Windows 10 version 2004 and later · English only for now</span>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap" class="band">
+  <div class="wrap section">
+    <div class="split bottom">
+      <div class="head grow-2">
+        <b class="eyebrow c-blue">ROADMAP</b>
+        <h2>Where Comi is going.</h2>
+        <p class="muted">Vote on what comes next in <a href="https://github.com/frankli-dev/comi-ai/discussions">GitHub Discussions</a>.</p>
+      </div>
+      <div class="card free grow-1">
+        <b>Free for now</b>
+        <p class="muted small">Comi is free while it grows. A paid plan comes later; this page will say what’s in it before it starts.</p>
+      </div>
+    </div>
+    <div class="grid grid-road">
+      <div class="card road"><b class="eyebrow c-green">NOW · 0.3</b><ul><li>Today, Timeline, Projects</li><li>People, Inbox, Assets, Vault</li><li>Cues and to dos, Map</li><li>SSH and API</li><li>Local AI Lite, Days journal</li></ul></div>
+      <div class="card road"><b class="eyebrow c-blue">NEXT · JOB SEARCH</b><ul><li>Log each application: the company, the role, the job link</li><li>Keep the form fields you filled, to reuse next time</li><li>Interviews, company calls and client calls, as to dos with a time</li><li>Automatic updates and a signed installer</li></ul></div>
+      <div class="card road"><b class="eyebrow c-orange">THEN · FOR TEAMS</b><ul><li>Shared projects for dev teams</li><li>Who’s on what, without screenshots</li><li>Part of the paid plan</li></ul></div>
+      <div class="card road"><b class="eyebrow c-purple">LATER</b><ul><li>Search the Days journal</li><li>Encrypted Notes</li><li>A standup draft, written for you</li><li>Ask Comi (local)</li><li>Breaks, wellbeing, automations</li></ul></div>
+      <div class="card road dim"><b class="eyebrow faint">NOT PLANNED</b><ul><li>Mac or Linux</li><li>Cloud AI</li><li>Screen capture of any kind</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- LIMITS + CHANGELOG -->
+<section id="changelog" class="wrap section grid grid-2">
+  <div>
+    <b class="eyebrow c-orange">HONEST LIMITS</b>
+    <h3 class="h3-big">What Comi doesn’t do yet.</h3>
+    <ul class="dots">
+      <li>Windows only, and English only</li>
+      <li>The installer isn’t signed yet, so Windows warns on first run</li>
+      <li>The local AI is small: it summarises, it doesn’t chat (yet)</li>
+      <li>No automatic updates yet: download the new version</li>
+      <li>One person, one PC: no sync between computers</li>
+    </ul>
+  </div>
+  <div>
+    <b class="eyebrow c-blue">CHANGELOG</b>
+    <h3 class="h3-big">What’s new.</h3>
+    <div class="changes">
+      <div class="card change"><b class="mono c-blue">0.3</b><span class="muted"><b class="fg">Dec 29</b> · To dos in Cues, the Days journal, a richer end of day, Local AI Lite.</span></div>
+      <div class="card change"><b class="mono c-blue">0.2</b><span class="muted"><b class="fg">Dec 28</b> · People, Map, Inbox and Assets.</span></div>
+      <div class="card change"><b class="mono c-blue">0.1</b><span class="muted"><b class="fg">Dec 28</b> · Timeline, Projects, Moments, Vault, SSH, API and Cues.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK WITH US -->
+<section id="together" class="band">
+  <div class="wrap section">
+    <div class="head">
+      <b class="eyebrow c-blue">WORK WITH US</b>
+      <h2>Help shape Comi.</h2>
+      <p class="lead">Bugs go to GitHub Issues; ideas, votes and partners to GitHub Discussions.</p>
+    </div>
+    <div class="grid grid-4">
+      <a class="card link-card" href="https://github.com/frankli-dev/comi-ai/issues"><h3>Report a bug</h3><p class="muted">Something broke or felt slow? Open an issue with the steps.</p><span class="c-blue">Issues →</span></a>
+      <a class="card link-card" href="https://github.com/frankli-dev/comi-ai/discussions"><h3>Ideas and votes</h3><p class="muted">Every roadmap item is a thread. Upvote what you’d use first.</p><span class="c-blue">Ideas →</span></a>
+      <a class="card link-card" href="https://github.com/frankli-dev/comi-ai/discussions"><h3>Show how you work</h3><p class="muted">Share your setup, hotkeys and project rules with others.</p><span class="c-blue">Show and tell →</span></a>
+      <a class="card link-card" href="https://github.com/frankli-dev/comi-ai/discussions"><h3>Teams and partners</h3><p class="muted">Want the team version early, or a tool that works with Comi?</p><span class="c-blue">Partners →</span></a>
+    </div>
+    <div class="cta">
+      <div class="grow-1"><b class="cta-title">Try Comi on your next working day.</b><p class="muted">Free for now. Works offline.</p></div>
+      <a class="btn btn-primary" href="https://github.com/frankli-dev/comi-ai/releases/latest">Download for Windows</a>
+      <a class="btn" href="https://github.com/frankli-dev/comi-ai/discussions">Open Discussions</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <section class="feedback" aria-labelledby="feedback">
+      <h2 id="feedback">Feedback</h2>
+      <p class="muted">Found a bug or want something added? <a href="https://github.com/frankli-dev/comi-ai/issues">Open an issue</a>. For a security problem, please use <a href="https://github.com/frankli-dev/comi-ai/security/advisories/new">private vulnerability reporting</a> and not a public issue. Ideas and votes live in <a href="https://github.com/frankli-dev/comi-ai/discussions">Discussions</a>.</p>
+    </section>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="#roadmap">Roadmap</a>
+      <a href="#changelog">Changelog</a>
+      <a href="#offline">Offline</a>
+      <a href="#privacy">Privacy</a>
+      <a href="https://github.com/frankli-dev/comi-ai/blob/main/LICENSE.md">Licence</a>
+    </nav>
+    <p class="credit">Raised and trained by <a href="https://github.com/frankli-dev">frankli-dev</a>, on one PC, offline</p>
+    <p class="copy">Free to fetch, not to copy. © 2026 frankli-dev · All rights reserved · <a href="https://github.com/frankli-dev/comi-ai/blob/main/LICENSE.md">Licence</a></p>
+  </div>
+</footer>
+</body>
+</html>
