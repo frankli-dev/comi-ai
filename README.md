@@ -1,10 +1,34 @@
+<p align="center">
+  <img src="docs/assets/night.png" alt="Comi, a pixel dog, at a desk in a night-time room" width="100%">
+</p>
+
 # Comi
 
-**Know where your day went. Offline.**
+**Your smart dog called Comi. Local-first, encrypted, AI-assisted.**
 
-Comi is a quiet companion for developers on Windows. It counts your working day by project, keeps your keys, servers and people in one place, and reminds you at a natural break. It never takes screenshots, and it works offline: it goes online only for your mail and calendars, when you ask.
+Comi is the all-in-one place for developers on Windows. It counts your working day by project, writes your daily summary, keeps your to dos and reminders on a hotkey, and holds your keys, servers, accounts and people in one encrypted folder. Nothing goes to the cloud: the AI runs on your PC, and Comi never takes screenshots.
 
 **Website:** https://frankli-dev.github.io/comi-ai/
+
+## Screenshots
+
+**Today**: your day so far, by project, with the summary Comi writes for you.
+
+![Today](docs/assets/screens/today.png)
+
+**Timeline**: every block of work, the commits and the moments you marked.
+
+![Timeline](docs/assets/screens/timeline.png)
+
+**Cues**: to dos and reminders from one hotkey, shown at a natural break.
+
+![Cues](docs/assets/screens/cues.png)
+
+**Days**: a journal of past days, filled in from your timeline.
+
+![Days](docs/assets/screens/days.png)
+
+<sub>The screenshots use made-up demo data.</sub>
 
 ## Download
 
@@ -14,7 +38,7 @@ The installer isn’t signed yet, so Windows may say the app is new: choose **Mo
 
 Comi is free for now. A paid plan comes later; the website will say what’s in it before it starts.
 
-## Feedback
+## Help shape Comi
 
 - Found a bug? [Open an issue](https://github.com/frankli-dev/comi-ai/issues).
 - A security problem? Use [private vulnerability reporting](https://github.com/frankli-dev/comi-ai/security/advisories/new), not a public issue.
@@ -26,6 +50,6 @@ This repository holds the website (in `docs/`, served by GitHub Pages), the rele
 
 ## Licence
 
-Free to use, not to copy: see [LICENSE.md](LICENSE.md). Comi includes open-source parts under their own licences, listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Comi is proprietary software, free to use under the terms in [LICENSE.md](LICENSE.md). It includes open-source components under their own licences, listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
-© 2026 frankli-dev
+© 2026 frankli-dev. All rights reserved.
