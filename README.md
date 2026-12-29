@@ -36,6 +36,14 @@ Get the latest installer from [Releases](https://github.com/frankli-dev/comi-ai/
 
 The installer isn’t signed yet, so Windows may say the app is new: choose **More info**, then **Run anyway**.
 
+**Check your download (optional).** The release page lists a `sha256:` digest next to the installer. [`verify/`](verify) is a tiny Rust tool, with no dependencies and no network access, that compares the two:
+
+```sh
+cargo run --release --manifest-path verify/Cargo.toml -- Comi_0.3.1_x64-setup.exe sha256:<digest from the release page>
+```
+
+It prints `OK` when the file is the published one. In PowerShell, `Get-FileHash Comi_0.3.1_x64-setup.exe` gives the same hash.
+
 Comi is free for now. A paid plan comes later; the website will say what’s in it before it starts.
 
 ## Help shape Comi
@@ -46,7 +54,7 @@ Comi is free for now. A paid plan comes later; the website will say what’s in 
 
 ## This repository
 
-This repository holds the website (in `docs/`, served by GitHub Pages), the releases, and the licence. Comi’s source code is not public.
+This repository holds the website (in `docs/`, served by GitHub Pages), the releases, the licence and the `verify` tool. Comi’s source code is not public.
 
 ## Licence
 

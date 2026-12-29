@@ -1,0 +1,9 @@
+[package]
+name = "comi-verify"
+version = "0.1.0"
+edition = "2024"
+description = "Check that a downloaded Comi installer is the one GitHub published."
+license-file = "../LICENSE.md"
+publish = false
+
+[dependencies]
